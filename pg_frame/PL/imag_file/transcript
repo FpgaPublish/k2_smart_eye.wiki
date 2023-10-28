@@ -1,0 +1,76 @@
+# Reading pref.tcl
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do {D:\f1_library2\b0_script_app\a7_modelsim\modelsim_sv_sim.do}
+# file_path.ini
+# file19187740
+# D:/f1_library2/k2_smart_eye/smart_eye_pa_demo/imag_file.sims/main_top.sv 
+# 
+# D:/f1_library2/k2_smart_eye/smart_eye_pa_demo/imag_file.sims/main_top.sv
+# D:/f1_library2/k2_smart_eye/smart_eye_pa_demo/imag_file.sims
+# main_top
+# .sv
+# reading modelsim.ini
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap work work 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 01:42:52 on Oct 28,2023
+# vlog -reportprogress 300 main_top.sv 
+# -- Compiling interface data_interface
+# -- Compiling package main_top_sv_unit
+# -- Compiling module main_top
+# 
+# Top level modules:
+# 	main_top
+# End time: 01:42:52 on Oct 28,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -coverage -voptargs="+acc" -sv_lib E:/software_fpga/modelsim/uvm-1.2/win64/uvm_dpi work.main_top 
+# Start time: 01:42:52 on Oct 28,2023
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.main_top_sv_unit(fast)
+# ** Warning: (vsim-PLI-3691) Expected a system task, not a system function '$fseek'.
+#    Time: 0 ns  Iteration: 0  Region: /main_top_sv_unit::vip_read_imag::new File: ./lib_vip/vip_read_imag.sv Line: 38
+# Loading work.main_top(fast)
+# Loading work.data_interface(fast__2)
+# Loading work.data_interface(fast)
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# hexadecimal
+# ** UI-Msg: (vish-4014) No objects found matching '/main_top/*'.
+# Error in macro D:\f1_library2\b0_script_app\a7_modelsim\modelsim_sv_sim.do line 19
+# ** UI-Msg: (vish-4014) No objects found matching '/main_top/*'.
+#     while executing
+# "add wave sim:/$n_workpath/*"
+add wave sim:/main_top/data_itf/*
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.main_top_sv_unit(fast)
+# ** Warning: (vsim-PLI-3691) Expected a system task, not a system function '$fseek'.
+#    Time: 0 ns  Iteration: 0  Region: /main_top_sv_unit::vip_read_imag::new File: ./lib_vip/vip_read_imag.sv Line: 38
+# Loading work.main_top(fast)
+# Loading work.data_interface(fast__2)
+# Loading work.data_interface(fast)
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+run -all
+# whole get dat =      460800
+# whole get row =         320
+# file_phs init ok
+# ** Note: $stop    : main_top.sv(42)
+#    Time: 1537 us  Iteration: 0  Instance: /main_top
+# Break in Module main_top at main_top.sv line 42
+# End time: 01:44:11 on Oct 28,2023, Elapsed time: 0:01:19
+# Errors: 0, Warnings: 2

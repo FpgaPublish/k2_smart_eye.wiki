@@ -1,0 +1,107 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/f1_library2/k2_smart_eye/smart_eye_pa_demo/imag_file.sims
+T_opt
+!s11d main_top_sv_unit D:/f1_library2/k2_smart_eye/smart_eye_pa_demo/imag_file.sims/work 1 data_interface 1 D:/f1_library2/k2_smart_eye/smart_eye_pa_demo/imag_file.sims/work 
+!s110 1698428573
+VJZB8O25WQgQc[VNOWT`X<2
+04 8 4 work main_top fast 0
+=1-5081407da23e-653bf69c-3d2-26a8
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+Ydata_interface
+Z2 !s105 main_top_sv_unit
+Z3 DXx4 work 16 main_top_sv_unit 0 22 kFjzjGb_lUIf:dE>FADEX2
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z5 !s110 1698428572
+!i10b 1
+!s100 2WLgW?[n3nziIQI8M9dBo3
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+I6nR5J5Ua50g[D:jEOS9G73
+S1
+R0
+w1698427611
+8./lib_interface/data_interface.sv
+Z6 F./lib_interface/data_interface.sv
+!i122 0
+L0 1 0
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z9 !s108 1698428572.000000
+Z10 !s107 public_macro.svh|./lib_phase/main_phase.sv|.\lib_phase\..\public_macro.svh|./lib_phase/file_phase.sv|./lib_vip/vip_read_imag.sv|./lib_interface/data_interface.sv|public_libs.svh|main_top.sv|
+Z11 !s90 -reportprogress|300|main_top.sv|
+!i113 0
+Z12 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vmain_top
+R4
+R3
+R5
+R7
+r1
+!s85 0
+!i10b 1
+!s100 A23SFA;X8YG2NaH4QX3En1
+IHI8CNmlODhFadM^IQe=eF1
+R2
+S1
+R0
+Z13 w1698428553
+Z14 8main_top.sv
+Z15 Fmain_top.sv
+!i122 0
+L0 25 26
+R8
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+Xmain_top_sv_unit
+!s115 data_interface
+R4
+R5
+VkFjzjGb_lUIf:dE>FADEX2
+r1
+!s85 0
+!i10b 1
+!s100 GIR^SHd0bC?VYhbj8_ngW0
+IkFjzjGb_lUIf:dE>FADEX2
+!i103 1
+S1
+R0
+R13
+R14
+R15
+Fpublic_libs.svh
+R6
+F./lib_vip/vip_read_imag.sv
+F./lib_phase/file_phase.sv
+F.\lib_phase\..\public_macro.svh
+F./lib_phase/main_phase.sv
+Fpublic_macro.svh
+!i122 0
+L0 22 0
+R8
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
