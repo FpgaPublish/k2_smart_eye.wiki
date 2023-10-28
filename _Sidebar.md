@@ -3,9 +3,9 @@
 <details> 
 <summary>PA </summary>
 
-[system verilog验证知识](./know/PA/SystemVerilog_Verify_Know.md)
+[SystemVerilog_Verify_Know](./know/PA/SystemVerilog_Verify_Know.md)
+[lib_vip.7z](./code/PA/lib_vip.7z)
 
-[验证IP库.7z](./code/PA/lib_vip.7z)
 </details>
 <details> 
 <summary>PC </summary>
@@ -18,7 +18,7 @@
 <details> 
 <summary>PL </summary>
 
-[脚本TCL库](./code/PL/lib_tcl.7z)
+[lib_tcl](./code/PL/lib_tcl.7z)
 
 </details>
 
