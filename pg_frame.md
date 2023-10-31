@@ -8,11 +8,14 @@
 
 ## PC
 
+### [smart_eye_pc_demo](./pg_frame/PC/smart_eye_pc_demo.zip)
+
 ## PS
 
 ## PL
 
 ### [imag_file](./pg_frame/PL/imag_file.zip)
+
 
 
 
